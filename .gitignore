@@ -1,0 +1,28 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+
+# Build
+*.ipa
+*.dSYM.zip
+*.dSYM
+.build/
+DerivedData/
+
+# Swift Package Manager
+.build/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# macOS
+.DS_Store
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
